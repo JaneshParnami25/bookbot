@@ -1,2 +1,3 @@
 # bookbot
-Bookbot sample python application to get familiar with the tools and basic python
+
+BookBot is my first [Boot.dev](https://www.boot.dev) project!
